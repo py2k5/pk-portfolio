@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting…</title>
+    <meta http-equiv="refresh" content="0;url=/pk-portfolio/" />
+    <script>
+      // SPA fallback for GitHub Pages
+      (function () {
+        var base = '/pk-portfolio';
+        var l = window.location;
+        if (!l.pathname.startsWith(base)) {
+          var path = l.pathname.replace(/^\//, '');
+          l.replace(base + (path ? '/' + path : '/') + l.search + l.hash);
+        }
+      })();
+    </script>
+  </head>
+  <body>Redirecting…</body>
+</html>
+
+
